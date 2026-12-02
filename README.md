@@ -269,4 +269,5 @@ The repository includes analytical views; source-table DDL and an automated Snow
 
 ### Sales vs Target
 
-![Sales vs Target](Screenshots/sales_vs_target.png
+![Sales vs Target](Screenshots/sales_vs_target.png)
+
